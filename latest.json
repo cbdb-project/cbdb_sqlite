@@ -1,8 +1,8 @@
 {
-  "sqlite_filename": "cbdb_20261107.sqlite3",
-  "sha256": "df3ee4961e7def9643ed78b967c753b560249e8e3c7aa660955bf598d9834e28",
-  "generated_at_utc": "2026-11-07T19:14:55Z",
+  "sqlite_filename": "cbdb_20261114.sqlite3",
+  "sha256": "d0726e9f33a046a0d9b30a8bc4993db745bab21ee1bdbd1a47f4725ffee4bbb1",
+  "generated_at_utc": "2026-11-14T19:15:10Z",
   "format": "sqlite3",
-  "huggingface_path": "history/cbdb_202611/cbdb_20261107.zip",
-  "huggingface_url": "https://huggingface.co/datasets/cbdb/cbdb-sqlite/resolve/main/history/cbdb_202611/cbdb_20261107.zip"
+  "huggingface_path": "history/cbdb_202611/cbdb_20261114.zip",
+  "huggingface_url": "https://huggingface.co/datasets/cbdb/cbdb-sqlite/resolve/main/history/cbdb_202611/cbdb_20261114.zip"
 }
