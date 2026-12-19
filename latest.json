@@ -1,23 +1,23 @@
 {
-    "sqlite_filename": "cbdb_20261218.sqlite3",
-    "sha256": "d63a2f1ac1b52e548cd0fb50e49c058a5704251ee20bb8dfab6bd72029040fbb",
-    "generated_at_utc": "2026-12-18T06:11:19Z",
+    "sqlite_filename": "cbdb_20261219.sqlite3",
+    "sha256": "dc61158c4a11d431795b0d8d53a9bf34504eab495716bcdeacebe60a4fbf2378",
+    "generated_at_utc": "2026-12-19T19:15:36Z",
     "format": "sqlite3",
     "huggingface_path": "latest.zip",
     "huggingface_url": "https://huggingface.co/datasets/cbdb/cbdb-sqlite/resolve/main/latest.zip",
     "biog_main_trimmed": {
         "max_persons": 649533,
-        "original_count": 664424,
+        "original_count": 664304,
         "kept_count": 649533,
-        "removed_count": 14891,
-        "kept_max_personid": 693307,
+        "removed_count": 14771,
+        "kept_max_personid": 693473,
         "rule": "kept the persons with the smallest c_personid; only BIOG_MAIN was trimmed, rows in other tables referring to removed persons were kept"
     },
     "full_release": {
-        "sqlite_filename": "cbdb_20261218.sqlite3",
-        "sha256": "8e1a5039c1c0b82317659ea27a008f2a511fa264449b36732b3651530171920c",
-        "biog_main_count": 664424,
-        "huggingface_path": "history/cbdb_202612/cbdb_20261218.zip",
-        "huggingface_url": "https://huggingface.co/datasets/cbdb/cbdb-sqlite/resolve/main/history/cbdb_202612/cbdb_20261218.zip"
+        "sqlite_filename": "cbdb_20261219.sqlite3",
+        "sha256": "d73d0549367a35927e93272304a3aaed2cfa276a31cfb641a3edea57a6e03cc5",
+        "biog_main_count": 664304,
+        "huggingface_path": "history/cbdb_202612/cbdb_20261219.zip",
+        "huggingface_url": "https://huggingface.co/datasets/cbdb/cbdb-sqlite/resolve/main/history/cbdb_202612/cbdb_20261219.zip"
     }
 }
